@@ -1,0 +1,152 @@
+Revisi Niki
+
+Gambar Hero
+
+Navbar Web niki di buat About Us, Tutorial Host Tutorial Agent
+
+Revisi semua hero pada tiap page dan berikan ornamen yang menarik sehingga jadi lebih modern. seperti contohnya nikilive.id 
+rubah image hero masing masing page menggunakan image url di bawah ini, lakukan satu persatu perubahan nya
+
+Tutorial Host : https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Page-Tutorial-Host.png
+Tutorial Agent : https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Page-Tutorial-Agent.png
+Become host : https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Page-Host.png
+Coin seller : https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Page-Coin-Seller.png
+Become Agent : https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Page-Agent.png
+Home Page: https://nikiliveagency.com/wp-content/uploads/2026/10/Hero-Homepage.png
+
+
+/// 9 Oktober, Revisi CTA  ///
+oke sekarang lakukan revisi untuk CTA CTA button nya sesuaikan 
+
+CTA Agent / Agency:
+https://nh5013pidw.akamaized.net/ghmanage/ghmanage/invite_agent.html?guild_id=17666&guild_code=cd227867f95d4e479609912f41cdaad2&uid=0&version=&v=240819&roomid=0&lang=en&_app=niki&platform=&version_code=
+
+CTA Host:
+https://nm4138jpcid.akamaized.net/agent/invite/landing?uid=63555330&token=63555330&lang=en&_app=niki&imgId=&channelId=copy&templateId=1
+
+CTA Download (Google Play & App Store):
+https://nm4138jpcid.akamaized.net/agent/invite/landing?uid=63555330&token=63555330&lang=en&_app=niki&imgId=&channelId=copy&templateId=1
+
+
+Jika dia CTA Join Now arahkan ke link https://d1j3n4gj01d4rd.cloudfront.net/event/jump/invite_agent?guild_id=17666&guild_code=cd227867f95d4e479609912f41cdaad2&_app=niki&lang=en. 
+
+Tanpa merubah design apapun hanya merubah link CTA nya saja
+
+
+URL TELE  https://t.me/NikiLiveSupport
+URL WA 	https://wa.me/+601172244147
+
+Notes yang belum 
+1. Web meto belum (lgi di tanyain pw admin web nya)
+2. Web emma no +60 blm masuk ke web 
+3. Sella web contact nya blm masuk ke web
+4. niki tinggal telegram samping blm bisa link ke apk telegram nya 
+5. Web emma contact samping blom bisa
+
+Sella wa 1 nya udah bener //done
+Sella wa 2 nya masih salah //done
+Sella tinggal tele
+
+Sella,emma tinggal telegram
+
+Ollamet 
+Btn CTA Become A agent https://olamet-client.olamet.net/build2/index.html#/subagentRegister?key=6c46753b47532ae24bd082a7c2810610&guildName=We&nick=We&lang=en
+Btn CTA Become A host https://olamet-client.olamet.net/build2/index.html#/memberInvitation?key=6c46753b47532ae24bd082a7c2810610&guildName=We&nick=We&lang=en
+Btn Sign in https://h5.olamet.net
+Btn PlayStore https://olamet-client.olamet.net/build2/index.html#/share?inviteCode=79DTZ5
+Btn AppStore  https://olamet-client.olamet.net/build2/index.html#/share?inviteCode=79DTZ5
+Btn Join us Agent https://olamet-client.olamet.net/build2/index.html#/subagentRegister?key=6c46753b47532ae24bd082a7c2810610&guildName=We&nick=We&lang=en
+Btn Join us Host https://olamet-client.olamet.net/build2/index.html#/memberInvitation?key=6c46753b47532ae24bd082a7c2810610&guildName=We&nick=We&lang=en
+
+Url image olamet
+Logo https://olametapp.com/wp-content/uploads/2026/10/logo.png
+
+Page home
+- Hero https://olametapp.com/wp-content/uploads/2026/10/Home-page-hero.png\
+- How it work di bawah step 4 https://olametapp.com/wp-content/uploads/2026/10/Olamet-Ecosystem.png
+
+Page Agent 
+- Agency types https://olametapp.com/wp-content/uploads/2026/10/Olamet-Agent-Roles.png
+- Widthdrawl (sub headline 2) https://olametapp.com/wp-content/uploads/2026/10/OlametYomet-Calculation.png
+- widthdrawl (sub headline 3) https://olametapp.com/wp-content/uploads/2026/10/Screenshot-2026-10-12-111507.png
+
+//WorldAgency
+Saya ingin menambahkan 3 apps lgi di web ini, ini menggunakan elementor html tidak perlu mengubah design warna nya, hanya menambahkan saja di bagian dan atur di layout nya saja 
+
+
+1.  Hala Voice Chat (Url logo https://worldagency.co/wp-content/uploads/2026/10/Logo-hala.png)
+
+🔗 become host : https://web.hehala.com/h5/index.html#/share_hostPage?uid=4163786
+
+🔗 become agent : https://web.hehala.com/h5/index.html#/share_agentPage?uid=4163786
+
+🔗 Link game player : https://web.hehala.com/h5/index.html#/share_gamePage?uid=4163786
+
+*2.  Kaya Chat* (Url Logo https://worldagency.co/wp-content/uploads/2026/10/Logo-Kaya.webp)
+
+🔗 Become agent Link : https://h5.kayachat.live/applyinvatefamily?user_id=10244362&language=en
+
+🔗 Become Host : https://h5.kayachat.live/invateshare?parent_id=10244362
+
+Code invite host : CVK6M5
+
+🔗 Link game player : https://h5.kayachat.live/invateshare?parent_id=10244362
+
+*3.  SweetLover* (Logo sweet lover https://worldagency.co/wp-content/uploads/2026/10/Logo-sweetlover.jpg)
+
+ios link：https://apps.apple.com/us/app/weeva/id6748106625?l=zh-Hans-CN 
+android link：https://play.google.com/store/apps/details?id=com.fine202.xiaosu
+
+Code invite Host : *bp7v2k*
+
+Contact ollamet 
+Gambar nya di ganti menggunakan gambar gambar url ini dan di buat carose;
+https://olametapp.com/wp-content/uploads/2025/06/unnamed-4.webp
+https://olametapp.com/wp-content/uploads/2025/06/unnamed-5.webp
+https://olametapp.com/wp-content/uploads/2025/06/unnamed-6.webp
+https://olametapp.com/wp-content/uploads/2025/06/unnamed-7.webp
+
+Contact olamet
+Email : olamet994@gmail.com
+Telegram : telegram.me/olametappservice
+Instagram : https://www.instagram.com/olametagency
+Tiktok : https://www.tiktok.com/@olametapp
+https://wa.me/+6285353344593
+https://wa.me/+628211812261 
+
+Gambar di page host 
+- Hero page https://olametapp.com/wp-content/uploads/2026/10/hero-host-1.png
+- Registration tutorial https://olametapp.com/wp-content/uploads/2026/10/Olamet-Host-Roles.png 
+
+//Selaweb//
+Become an agency https://guild.selalive.com/#/register?code=3xEVCq
+Become an host https://guild.selalive.com/#/download/?code=3xEVCq
+WhatsApp1 https://wa.me/601172244147
+WhatsApp2 https://wa.me/62882000279959
+Email : selaliveofficial@gmail.com
+Telegram : telegram.me/Emmalivesupport
+Instagram : selaliveofficial
+Tiktok : selaliveofficial
+
+//Agency// 
+Gemgala Agency done done
+Gemgala Agent done done
+Gemgala live done
+Gemgala App done done 
+Gemgala host done done
+
+//hala//
+pada bagian contact gunakan form submit ketika di submit langsung mengirimkan ke email halalive2026@gmail.com 
+
+Navbar nya di sesuaikan dan ada penambahan 
+Di navbar "Host" nya di jadikan dropdown dengan opsi pilihan 
+How to Become a Host slug nya host
+Benefit dan reward host slug nya elementor-page-3451
+How to Withdraw slug nya how-to-withdraw
+
+"Agency" di jadikan dropdown dengan opsi pilihan 
+How to Become An Agent slug nya agency
+Benefit and Reward Agency slug nya benefit-and-reward-agency
+How to Withdraw slug nya how-to-withdraw
+
+lalu tambahkan news di luar dropdown slug nya category/blog/
